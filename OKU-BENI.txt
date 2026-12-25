@@ -1,0 +1,12 @@
+CANLI KAMERA ATÖLYESİ - 
+
+Kurulum (bir kez):   python -m pip install -r gereksinimler.txt
+Çalıştırma:          terminali BU klasörde açın, sonra  python adim1_kamera.py
+Kontrol:             python kontrol.py     (TAMAM / HATA / BOŞ yazar)
+
+
+Kameranız varsa dosyanın başındaki satırı değiştirin:
+  KAYNAK = 0
+
+Kayıtlı fotoğraflar cekilenler klasörüne yazılır ve bilgisayardan çıkmaz.
+
